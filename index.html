@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAFIA (DUBAI)</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+
+body{
+min-height:100vh;
+background:
+linear-gradient(180deg, rgba(0,0,0,.75), rgba(0,0,0,.95)),
+url('https://images.unsplash.com/photo-1517649763962-0c623066013b');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+color:#fff;
+}
+
+.card{
+width:100%;
+max-width:420px;
+padding:22px;
+text-align:center;
+}
+
+.badge{
+display:inline-block;
+padding:6px 14px;
+border-radius:20px;
+background:linear-gradient(45deg,#d4af37,#ff0000);
+font-weight:800;
+margin-bottom:10px;
+}
+
+h1{
+font-size:26px;
+font-weight:900;
+margin:8px 0 6px;
+}
+
+.timer{
+font-size:44px;
+font-weight:900;
+color:#ff0000;
+margin:8px 0;
+}
+
+.list{
+text-align:left;
+margin:18px auto;
+font-size:16px;
+line-height:1.6;
+}
+
+.list p::before{
+content:"✔ ";
+color:#00ff6a;
+font-weight:900;
+}
+
+.btn-wrap{margin-top:22px;position:relative}
+
+.btn{
+width:100%;
+padding:16px;
+font-size:20px;
+font-weight:900;
+border:none;
+border-radius:14px;
+color:#fff;
+background:#ff0000;
+cursor:pointer;
+box-shadow:0 0 0 rgba(255,0,0,.6);
+animation:glow 1.6s infinite;
+}
+
+@keyframes glow{
+0%{box-shadow:0 0 0 0 rgba(255,0,0,.7)}
+70%{box-shadow:0 0 0 14px rgba(255,0,0,0)}
+100%{box-shadow:0 0 0 0 rgba(255,0,0,0)}
+}
+
+.btn:disabled{background:#777;animation:none;cursor:not-allowed}
+
+.footer{
+margin-top:16px;
+font-size:14px;
+opacity:.9;
+}
+</style>
+</head>
+
+<body>
+<div class="card">
+
+<div class="badge">DUBAI EDITION</div>
+
+<h1>MAFIA (DUBAI) 🏏🔥</h1>
+
+<div class="timer" id="t">45</div>
+
+<div class="list">
+<p>क्रिकेट से जुड़ी जानकारी और एनालिसिस</p>
+<p>मैच और टॉस से पहले अपडेट</p>
+<p>अनुभवी टीम द्वारा रिसर्च</p>
+<p>सिर्फ़ जानकारी — कोई गारंटी दावा नहीं</p>
+</div>
+
+<div class="btn-wrap">
+<button class="btn" id="b" onclick="go()">JOIN TELEGRAM</button>
+</div>
+
+<div class="footer">FREE JOINING सीमित समय के लिए</div>
+
+</div>
+
+<script>
+let s=45,lock=false;
+const t=document.getElementById('t');
+const b=document.getElementById('b');
+
+setInterval(()=>{ if(s>0){s--;t.innerText=s;} },1000);
+
+function go(){
+ if(lock) return;
+ lock=true;
+ b.disabled=true;
+ location.href="https://t.me/+LcWBedBtBNNlMzVl";
+}
+</script>
+</body>
+</html>
